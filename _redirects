@@ -1,2 +1,5 @@
 # Netlify / compatible static hosts: consolidate legacy host to preferred origin.
 https://landing.addprocess.pro/*  https://addprocess.pro/:splat  301!
+
+# Renamed case study URL (Luma Infotech -> EliNext).
+/customers/luma-infotech-ai-lead-acquisition-case-study  /customers/elinext-ai-lead-acquisition-case-study  301
